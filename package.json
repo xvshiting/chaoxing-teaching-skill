@@ -1,37 +1,40 @@
 {
-  "name": "@quenda-skill/chaoxing",
+  "name": "@xvshiting/teaching-skills",
   "version": "1.0.0",
-  "description": "超星学习通自动化技能 - 查询和管理课程内容、题库、考试、图谱等",
+  "description": "通用教学平台技能库 - 支持学习通、雨课堂、智慧树等多个平台的教学自动化",
   "keywords": [
     "quenda",
     "skill",
     "agent-skill",
+    "teaching",
+    "education",
     "chaoxing",
     "学习通",
     "超星",
+    "雨课堂",
+    "智慧树",
     "automation",
-    "education",
     "claude-code",
     "cursor",
     "codex"
   ],
-  "author": "Quenda Community",
+  "author": "xvshiting",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/xvshiting/chaoxing-teaching-skill.git"
+    "url": "git+https://github.com/xvshiting/teaching-skills.git"
   },
   "bugs": {
-    "url": "https://github.com/xvshiting/chaoxing-teaching-skill/issues"
+    "url": "https://github.com/xvshiting/teaching-skills/issues"
   },
-  "homepage": "https://github.com/xvshiting/chaoxing-teaching-skill#readme",
+  "homepage": "https://github.com/xvshiting/teaching-skills#readme",
   
   "files": [
     "skills/**/*"
   ],
   
   "scripts": {
-    "test": "python skills/chaoxing/tests/test_basic.py"
+    "test": "python skills/chaoxing-teaching/tests/test_basic.py"
   },
   
   "engines": {

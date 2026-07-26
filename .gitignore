@@ -13,8 +13,8 @@ testdata/
 cookies.json
 *.xlsx
 *.xls
-!assets/templates/*.xlsx
-!assets/templates/*.xls
+!**/assets/templates/*.xlsx
+!**/assets/templates/*.xls
 
 # 临时文件
 *.tmp
@@ -30,3 +30,6 @@ cookies.json
 # npm
 .npm
 .npmrc
+
+# Git
+.git/

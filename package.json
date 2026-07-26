@@ -1,0 +1,45 @@
+{
+  "name": "@quenda-skill/chaoxing",
+  "version": "1.0.0",
+  "description": "超星学习通自动化技能 - 查询和管理课程内容、题库、考试、图谱等",
+  "keywords": [
+    "quenda",
+    "skill",
+    "agent-skill",
+    "chaoxing",
+    "学习通",
+    "超星",
+    "automation",
+    "education",
+    "claude-code",
+    "cursor",
+    "codex"
+  ],
+  "author": "Quenda Community",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xvshiting/chaoxing-teaching-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xvshiting/chaoxing-teaching-skill/issues"
+  },
+  "homepage": "https://github.com/xvshiting/chaoxing-teaching-skill#readme",
+  
+  "files": [
+    "skills/**/*"
+  ],
+  
+  "scripts": {
+    "test": "python skills/chaoxing/tests/test_basic.py"
+  },
+  
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

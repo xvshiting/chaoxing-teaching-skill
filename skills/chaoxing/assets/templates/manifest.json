@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "provider": "Chaoxing",
+  "official": true,
+  "discovered_from_course_id": "236203929",
+  "synced_at": "2026-07-23T13:26:39.844584",
+  "templates": [
+    {
+      "id": "question-bank-excel",
+      "operation": "question-import",
+      "file": "question-bank-import.xls",
+      "source_url": "https://mooc1.chaoxing.com/import-export-ans/template/importQuestionTemplateNew.xls",
+      "size": 40448,
+      "sha256": "376e3b144ddace840cb1d015cb1745b4311074fae7211410415fe218609f88df"
+    },
+    {
+      "id": "course-graph-excel",
+      "operation": "course-graph-import",
+      "file": "course-graph-import.xlsx",
+      "source_url": "https://mooc1.chaoxing.com/import-export-ans/template/importTopicTemplate.xlsx",
+      "size": 10704,
+      "sha256": "13906ce5bff74ea8b108961018753b53e827f7ba49ba908b0f9d1b127ac57d5b"
+    }
+  ]
+}

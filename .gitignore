@@ -1,0 +1,32 @@
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.DS_Store
+
+# 测试和调试文件
+*.debug.html
+testdata/
+
+# 敏感数据
+cookies.json
+*.xlsx
+*.xls
+!assets/templates/*.xlsx
+!assets/templates/*.xls
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# npm
+.npm
+.npmrc

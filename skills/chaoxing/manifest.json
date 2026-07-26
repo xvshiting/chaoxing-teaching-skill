@@ -1,0 +1,100 @@
+{
+  "name": "chaoxing",
+  "version": "1.0.0",
+  "description": "超星学习通自动化技能包",
+  "author": "Quenda Community",
+  "created": "2025-01-09",
+  "updated": "2025-01-09",
+  
+  "capabilities": {
+    "authentication": {
+      "scripts": ["chaoxing_qr_login.py"],
+      "description": "扫码登录和 Cookie 管理"
+    },
+    "query": {
+      "scripts": [
+        "get_student_courses.py",
+        "get_teacher_courses.py",
+        "get_course_classes.py",
+        "get_course_detail.py",
+        "get_student_list.py",
+        "get_homework_list.py",
+        "get_homework_questions.py",
+        "get_class_activities.py",
+        "manage_exam.py"
+      ],
+      "description": "查询课程、班级、作业、考试等"
+    },
+    "management": {
+      "scripts": [
+        "manage_course_modules.py",
+        "manage_authoring.py",
+        "sync_official_templates.py"
+      ],
+      "description": "管理课程图谱、题库、考试、章节等"
+    },
+    "diagnostics": {
+      "scripts": [
+        "inspect_*.py",
+        "observe_browser.py",
+        "audit_graph_duplicate_resources.py"
+      ],
+      "description": "诊断和调试工具（仅供开发使用）"
+    }
+  },
+  
+  "files": {
+    "scripts": {
+      "count": 27,
+      "main_scripts": 20,
+      "diagnostic_scripts": 7
+    },
+    "references": {
+      "count": 5,
+      "files": [
+        "safety-and-contracts.md",
+        "api-reference.md",
+        "authoring.md",
+        "import-templates.md",
+        "login-guide.md"
+      ]
+    },
+    "assets": {
+      "templates": [
+        "question-bank-import.xls",
+        "course-graph-import.xlsx"
+      ],
+      "manifest": "templates/manifest.json"
+    }
+  },
+  
+  "requirements": {
+    "python": ">=3.8",
+    "dependencies": [
+      "requests>=2.28.0",
+      "playwright>=1.40.0"
+    ],
+    "system": [
+      "Chromium browser (for Playwright)"
+    ]
+  },
+  
+  "security": {
+    "risk_levels": ["read-only", "sensitive-read", "write", "high-risk"],
+    "confirmation_required": ["write", "high-risk"],
+    "cookie_storage": "~/.chaoxing/cookies.json",
+    "sensitive_data": ["姓名", "学号", "成绩", "手机号", "提交状态"]
+  },
+  
+  "testing": {
+    "status": "partial",
+    "coverage": "核心功能已验证，缺少自动化测试",
+    "manual_tests_passed": [
+      "扫码登录",
+      "课程列表查询",
+      "班级信息查询",
+      "作业列表查询",
+      "考试管理"
+    ]
+  }
+}

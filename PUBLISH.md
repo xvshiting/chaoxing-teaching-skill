@@ -1,92 +1,56 @@
-# 发布完成！
+# 发布说明
 
-## ✅ 已创建发布包
+## 📦 仓库信息
 
-发布包位置：`chaoxing-skill/`
-
-符合 **npx skills** 规范，可以通过以下方式安装：
+**名称：** teaching-skills  
+**地址：** https://github.com/xvshiting/teaching-skills  
+**类型：** 通用教学平台技能库
 
 ---
 
-## 📦 三种发布方式
+## 🚀 安装方式
 
-### 方式 1：发布到 GitHub（推荐）
+### 用户安装（推荐）
 
 ```bash
-# 1. 初始化 Git
-cd chaoxing-skill
-git init
-git add .
-git commit -m "v1.0.0 - 学习通自动化技能首次发布"
-
-# 2. 推送到 GitHub（使用你提供的仓库地址）
-git remote add origin git@github.com:xvshiting/chaoxing-teaching-skill.git
-git branch -M main
-git push -u origin main
-
-# 3. 用户安装
-npx skills add xvshiting/chaoxing-teaching-skill
+npx skills add xvshiting/teaching-skills --skill chaoxing
 ```
 
-### 方式 2：发布到 npm
+### 其他安装方式
 
 ```bash
-# 1. 登录 npm
-npm login
+# 安装到特定 agent
+npx skills add xvshiting/teaching-skills --skill chaoxing -a claude-code
 
-# 2. 发布
-cd chaoxing-skill
-npm publish --access public
+# 全局安装
+npx skills add xvshiting/teaching-skills --skill chaoxing -g
 
-# 3. 用户安装
-npx skills add @quenda-skill/chaoxing
-```
-
-### 方式 3：本地分发
-
-```bash
-# 用户可以直接克隆并安装
-git clone git@github.com:xvshiting/chaoxing-teaching-skill.git
-npx skills add ./chaoxing-teaching-skill
+# 从本地安装
+git clone https://github.com/xvshiting/teaching-skills.git
+npx skills add ./teaching-skills --skill chaoxing
 ```
 
 ---
 
-## 📁 发布包内容
+## 📁 项目结构
 
 ```
-chaoxing-skill/
-├── README.md                    # 用户友好说明
-├── INSTALL.md                   # 安装指南
-├── package.json                 # npm 配置
-├── .gitignore                   # Git 忽略配置
+teaching-skills/
+├── skills/
+│   ├── chaoxing/              # 学习通（✅ 可用）
+│   │   ├── SKILL.md           # 技能定义
+│   │   ├── scripts/           # 27 个 Python 脚本
+│   │   ├── references/        # 5 个参考文档
+│   │   ├── tests/             # 测试
+│   │   └── assets/            # 官方模板
+│   │
+│   └── teaching-analysis/     # 教学分析（📋 规划中）
+│       └── SKILL.md
 │
-└── skills/chaoxing/             # Skill 核心
-    ├── SKILL.md                 # Skill 定义（符合规范）
-    ├── README.md                # 详细说明
-    ├── CHANGELOG.md             # 更新日志
-    ├── manifest.json            # 资源清单
-    │
-    ├── scripts/                 # 27 个脚本
-    │   ├── chaoxing_qr_login.py
-    │   ├── get_student_courses.py
-    │   ├── get_teacher_courses.py
-    │   ├── manage_authoring.py
-    │   └── ...
-    │
-    ├── references/              # 5 个参考文档
-    │   ├── safety-and-contracts.md
-    │   ├── api-reference.md
-    │   ├── authoring.md
-    │   ├── import-templates.md
-    │   └── login-guide.md
-    │
-    ├── tests/                   # 测试
-    │   └── test_basic.py
-    │
-    └── assets/templates/        # 官方模板
-        ├── question-bank-import.xls
-        └── course-graph-import.xlsx
+├── README.md                  # 项目说明
+├── INSTALL.md                 # 安装指南
+├── package.json               # npm 配置
+└── .gitignore                 # Git 忽略配置
 ```
 
 ---
@@ -113,80 +77,89 @@ chaoxing-skill/
 
 ---
 
-## 🎯 用户使用流程
-
-1. **安装 skill**
-   ```bash
-   npx skills add xvshiting/chaoxing-teaching-skill
-   ```
-
-2. **安装依赖**
-   ```bash
-   pip install requests playwright
-   playwright install chromium
-   ```
-
-3. **开始使用**
-   直接向 AI Agent 提问：
-   - "查询我的学习通课程"
-   - "查看课程 236123335 的班级信息"
-   - "帮我管理知识图谱"
-
-Agent 会自动调用相应的脚本完成任务！
-
----
-
-## 📊 技术规格
+## 📊 统计信息
 
 | 项目 | 数量 |
 |-----|------|
-| 核心脚本 | 27 个 |
+| 可用技能 | 1 个 |
+| 规划技能 | 1 个 |
+| Python 脚本 | 27 个 |
 | 参考文档 | 5 个 |
-| 官方模板 | 2 个 |
-| 测试脚本 | 1 个 |
-| 总代码量 | ~5000 行 |
-
-**支持的操作：**
-- 查询：课程、班级、作业、考试、图谱等
-- 管理：题库、章节、讨论、图谱节点等
-- 创作：题目、随堂测试、试卷等
+| 总代码量 | ~11,000 行 |
 
 ---
 
-## 🚀 下一步
+## 🎯 支持的操作
 
-### 推送到 GitHub
+### 查询功能
+- ✅ 学生/教师课程列表
+- ✅ 课程班级信息
+- ✅ 作业列表和题目
+- ✅ 考试列表和成绩
+- ✅ 班级活动
+- ✅ 知识图谱、题库、章节、讨论
+
+### 管理功能
+- ✅ 创建题目
+- ✅ 创建随堂测试
+- ✅ 创建试卷
+- ✅ 管理知识图谱
+- ✅ 新建章节和讨论
+
+### 敏感操作
+- ✅ 学生名单查询
+- ✅ 成绩查询和导出
+- ✅ 未交卷名单
+
+---
+
+## 📝 发布步骤
+
+### 1. 创建 GitHub 仓库
+
+访问 https://github.com/new 创建仓库：
+- **名称：** teaching-skills
+- **描述：** 通用教学平台技能库 - 支持学习通、雨课堂、智慧树等多个平台
+- **公开：** Public
+- **不要初始化：** README、.gitignore、LICENSE（我们已有）
+
+### 2. 推送代码
 
 ```bash
-# 1. 进入发布目录
-cd chaoxing-skill
-
-# 2. 初始化 Git
-git init
-git add .
-git commit -m "v1.0.0 - 学习通自动化技能首次发布"
-
-# 3. 推送到 GitHub
-git remote add origin git@github.com:xvshiting/chaoxing-teaching-skill.git
-git branch -M main
+cd teaching-skills
+git remote add origin git@github.com:xvshiting/teaching-skills.git
 git push -u origin main
-
-# 4. 测试安装
-# 在另一个目录测试
-npx skills add xvshiting/chaoxing-teaching-skill
 ```
 
-### 分享给用户
-
-用户可以通过以下命令安装：
+### 3. 测试安装
 
 ```bash
-npx skills add xvshiting/chaoxing-teaching-skill
+# 在另一个目录测试
+npx skills add xvshiting/teaching-skills --skill chaoxing
 ```
 
 ---
 
-**GitHub 仓库：** https://github.com/xvshiting/chaoxing-teaching-skill  
+## 🌟 未来规划
+
+### 短期（1-2 周）
+- [ ] 添加使用示例和教程
+- [ ] 完善错误提示
+- [ ] 收集用户反馈
+
+### 中期（1-2 月）
+- [ ] 开发 teaching-analysis 技能
+- [ ] 添加更多测试覆盖
+- [ ] 性能优化
+
+### 长期（3-6 月）
+- [ ] 支持雨课堂平台
+- [ ] 支持智慧树平台
+- [ ] 提供可视化界面
+
+---
+
+**GitHub：** https://github.com/xvshiting/teaching-skills  
 **发布状态：** 🟢 准备就绪  
 **发布日期：** 2025-01-09  
 **版本：** 1.0.0  
